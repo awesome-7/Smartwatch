@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f1f5f9;
+  font-family: geneva;
+  /* max-width: 1200px; */
+}
+
+.container {
+  margin: auto;
+  padding: 0;
+}

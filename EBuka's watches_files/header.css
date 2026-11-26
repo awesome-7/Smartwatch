@@ -1,0 +1,49 @@
+header {
+  font-family: Helevtica;
+  display: flex;
+  justify-content: space-between;
+  background-color: #bebaba;
+  color: #1e40af;
+  padding: 16px 20px;
+  align-items: center;
+  margin: auto;
+  position: sticky;
+  top: 0;
+  z-index: 1900;
+  max-width: 1200px;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-weight: 700;
+  display: flex;
+  color: white;
+  font-size: 24px;
+  align-content: center;
+  gap: 4px;
+}
+
+h1 img {
+  height: 24px;
+  width: 24px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  font-size: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #313133;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
